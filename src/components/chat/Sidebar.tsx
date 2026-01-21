@@ -35,7 +35,7 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
               exit={{ opacity: 0, x: -10 }}
               transition={{ duration: 0.15 }}
             >
-              Bot Verse
+              BOTSPOT
             </motion.h1>
           )}
         </AnimatePresence>
